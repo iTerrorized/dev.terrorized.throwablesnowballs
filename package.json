@@ -1,0 +1,24 @@
+{
+  "name": "dev.terrorized.throwablesnowballs",
+  "displayName": "Throwable Snowballs",
+  "version": "1.0.2",
+  "description": "Throwable snowballs avatar accessory for VRChat, with a guided installer.",
+  "url": "https://github.com/iTerrorized/dev.terrorized.throwablesnowballs",
+  "unity": "2022.3",
+  "vpmDependencies": {
+    "com.vrchat.avatars": "^3.8.1",
+    "com.vrcfury.vrcfury": ">=1.1000.0",
+    "dev.terrorized.drm": "^1.4.0"
+  },
+  "keywords": [
+    "Terrorized",
+    "VRChat",
+    "Snowball",
+    "Avatar"
+  ],
+  "author": {
+    "name": "Terrorized",
+    "email": "xterrorized@outlook.com",
+    "url": "https://terrorized.dev"
+  }
+}
